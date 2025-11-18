@@ -8,8 +8,7 @@ This project demonstrates real-world data operations, exception management, work
 
 # 🎥 Demo Video
 
-https://github.com/YOUR_GITHUB/mini-recon-ai/demo.mp4
-
+https://github.com/gantumurbattumur/mini-recon-ai/blob/main/demo-video.mov
 ---
 
 # 🖼 Screenshots
