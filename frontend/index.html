@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Recon AI Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <h1>Mini Recon AI Dashboard</h1>
+
+  <div class="buttons">
+    <button onclick="runReconciliation()">Run Reconciliation</button>
+    <button onclick="runAI()">Generate AI Explanations</button>
+  </div>
+
+  <table id="issuesTable">
+    <thead>
+      <tr>
+        <th>Trade ID</th>
+        <th>Category</th>
+        <th>Severity</th>
+        <th>Details</th>
+        <th>AI Cause</th>
+        <th>AI Action</th>
+        <th>Status</th>
+        <th>Resolve</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

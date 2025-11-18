@@ -1,0 +1,107 @@
+/* --- Base Layout --- */
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #f7f8fa;
+  padding: 30px;
+  color: #333;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* --- Buttons --- */
+
+.buttons button {
+  padding: 10px 20px;
+  margin-right: 15px;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  background: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buttons button:hover {
+  background: #4338ca;
+}
+
+/* --- Table Styling --- */
+
+table {
+  width: 100%;
+  margin-top: 25px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+thead {
+  background: #e5e7eb;
+}
+
+th {
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+td {
+  padding: 14px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* --- Modern Pill Badges --- */
+
+.badge, .severity {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+  white-space: nowrap;
+}
+
+.orange { background: #F4A259; }
+.red { background: #E76F51; }
+.blue { background: #2A9D8F; }
+.gray { background: #6C757D; }
+
+.critical { background: #D62828; }
+.high { background: #F77F00; }
+.medium { background: #F4A259; }
+.low { background: #2A9D8F; }
+
+.badge:hover, .severity:hover {
+  opacity: 0.85;
+  transition: 0.2s;
+}
+
+/* --- Resolve Button --- */
+
+table button {
+  padding: 6px 12px;
+  font-size: 13px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+table button:hover {
+  background: #ddd;
+}
